@@ -1,0 +1,34 @@
+{
+  "id": "alpoge",
+  "title": "Remark on a proof of the Riemann Hypothesis",
+  "url": "https://alpo.ge/remark.pdf",
+  "date": "2026-11-20",
+  "author": "Levent Alpöge",
+  "kind": "essay",
+  "metaphors": [
+    {
+      "district": "grief",
+      "title": "Loss of a guiding light",
+      "paraphrase": "Proving the problem that oriented his mathematical life since childhood feels like losing a principal guiding light, even as it opens a wider dawn across science.",
+      "style_hint": "A tall lighthouse whose lantern dims as a pale sunrise breaks on the horizon."
+    },
+    {
+      "district": "games",
+      "title": "Flying and sparkling near the finish line",
+      "paraphrase": "After months of working side by side, Claude far outpaced its human partner in the home stretch—flying, dancing, and sparkling near the finish line.",
+      "style_hint": "A race finish tape with bright sparks rising above the lane."
+    },
+    {
+      "district": "religion",
+      "title": "The sacred object",
+      "paraphrase": "Calls the Riemann Hypothesis the sacred object of mathematics since childhood, and describes seeing all of number theory united in the proof as transcendence and a glimpse of miracles ahead.",
+      "style_hint": "A small domed sanctuary enclosing a glowing geometric relic."
+    },
+    {
+      "district": "terrain",
+      "title": "A harebrained tornado through number theory",
+      "paraphrase": "Describes the rapid rush of ideas with Claude as a harebrained tornado sweeping across number theory, leaving him with a complete proof before he has mastered the vast neighbourhood around it.",
+      "style_hint": "A swirling funnel cloud crossing a patchwork of mapped hills."
+    }
+  ]
+}

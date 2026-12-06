@@ -1,0 +1,30 @@
+{
+  "id": "simonelli",
+  "title": "The Crisis in Mathematics and the Prospect of AIcademia",
+  "url": "https://www.ryansimonelli.com/absolute-irony-blog/the-crisis-in-mathematics-and-the-prospect-of-aicademia",
+  "date": "2026-08-01",
+  "author": "Ryan Simonelli",
+  "kind": "essay",
+  "metaphors": [
+    {
+      "district": "build",
+      "title": "Art museum curators rather than artists",
+      "paraphrase": "Echoing Grant Sanderson, pictures future human mathematicians relegated from creating art to serving as museum curators selecting and arranging exhibits from a vast space of AI-generated theorems.",
+      "style_hint": "A neoclassical gallery facade with framed geometric canvases visible inside."
+    },
+    {
+      "district": "terrain",
+      "title": "Rediscovering well-trodden territory",
+      "paraphrase": "Once autonomous AIcademia races ahead with unreadable AI-native textbooks, anything a human dreams up is merely rediscovering territory already mapped and trodden by machines.",
+      "style_hint": "A trail lined with dense bootprints leading over a ridge."
+    },
+    {
+      "district": "games",
+      "title": "Giving up skiing for a skiing robot",
+      "paraphrase": "A reader asks whether enjoying skiing stops making sense just because a robot can ski better than you.",
+      "author": "Readers on Simonelli's post",
+      "kind": "comment",
+      "style_hint": "A snowy ski slope with a wooden chalet and two ski tracks."
+    }
+  ]
+}

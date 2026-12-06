@@ -1,0 +1,24 @@
+{
+  "id": "hoel",
+  "title": "On the day the Riemann hypothesis fell to AI, I took my son for a walk",
+  "url": "https://www.theintrinsicperspective.com/p/on-the-day-the-riemann-hypothesis",
+  "date": "2026-11-21",
+  "author": "Erik Hoel",
+  "kind": "essay",
+  "metaphors": [
+    {
+      "district": "terrain",
+      "title": "The black pond without us",
+      "paraphrase": "On the day the Riemann Hypothesis falls, his young son pokes a wizard's staff into a still black pond to touch his reflection; when they walk away into a sunlit clearing, the reflection stays still and perfect without them.",
+      "style_hint": "A dark mirror-still pond ringed by trees with a wooden staff resting on the bank."
+    },
+    {
+      "district": "speed",
+      "title": "Giving up swimming for submarines",
+      "paraphrase": "A reader pushes back against halting a child's math lessons, comparing giving up on mathematics because of AI to giving up on swimming because submarines exist.",
+      "author": "Readers on Hoel's post",
+      "kind": "comment",
+      "style_hint": "A sleek submarine hull surfacing beside a small swimmer's pier."
+    }
+  ]
+}

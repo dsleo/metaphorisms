@@ -1,0 +1,22 @@
+{
+  "id": "lieblich",
+  "title": "On disclosure and shame",
+  "url": "https://proofsandprompts.com/2026/10/24/on-disclosure-and-shame/",
+  "date": "2026-10-24",
+  "author": "Max Lieblich",
+  "kind": "essay",
+  "metaphors": [
+    {
+      "district": "build",
+      "title": "Disclosing a house defect or chalk theft",
+      "paraphrase": "Calling it an AI disclosure frames machine collaboration like revealing a structural defect when selling a house, reporting a data breach, or confessing a conviction for stealing and crushing chalk.",
+      "style_hint": "A pitched-roof house with a visible crack and an inspector's clipboard."
+    },
+    {
+      "district": "body",
+      "title": "More like dogs than hammers",
+      "paraphrase": "Suggests the tinge of shame around AI tools comes from sensing that they carry agency—feeling more like living dogs than inert hammers.",
+      "style_hint": "A workshop bench with a resting dog beside a wooden mallet."
+    }
+  ]
+}

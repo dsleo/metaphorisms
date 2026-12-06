@@ -1,0 +1,28 @@
+{
+  "id": "gallagher",
+  "title": "Slow Maths",
+  "url": "https://proofsandprompts.com/2026/11/03/slow-maths/",
+  "date": "2026-11-03",
+  "author": "Isabelle Gallagher",
+  "kind": "essay",
+  "metaphors": [
+    {
+      "district": "games",
+      "title": "An ultra-doped race",
+      "paraphrase": "Institutional access to swarms of AI agents acts like performance-enhancing drugs, turning mathematical research into an ultra-doped race where researchers feel forced to dope just to stay competitive.",
+      "style_hint": "A stadium sprint track with a syringe tower beside the starting blocks."
+    },
+    {
+      "district": "food",
+      "title": "Slow maths like slow food",
+      "paraphrase": "Calls for a slow maths movement modeled on slow food, prizing patient craft, writing, and transmission over industrial-speed publication.",
+      "style_hint": "A rustic kitchen hearth with a slow-simmering pot and an open notebook."
+    },
+    {
+      "district": "terrain",
+      "title": "Slow tourism down side paths",
+      "paraphrase": "Modeled on slow tourism, slow maths defends the freedom to wander onto detours and side paths that often prove richer and more beautiful than the original destination.",
+      "style_hint": "A forked country footpath winding off a straight road toward a hilltop bench."
+    }
+  ]
+}

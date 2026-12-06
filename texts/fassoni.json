@@ -1,0 +1,28 @@
+{
+  "id": "fassoni",
+  "title": "Discovering, knowing, inhabiting: the Realm of Mathematics after the Riemann Hypothesis",
+  "url": "https://proofsandprompts.com/2026/12/06/discovering-knowing-inhabiting-the-realm-of-mathematics-after-the-riemann-hypothesis/",
+  "date": "2026-12-06",
+  "author": "Artur César Fassoni",
+  "kind": "essay",
+  "metaphors": [
+    {
+      "district": "terrain",
+      "title": "The unbathed waterfall",
+      "paraphrase": "A waterfall marked on a map where nobody has ever bathed is not truly a waterfall; the Realm of Mathematics lives not in territories charted by machines but in the humans who inhabit it and cultivate its garden.",
+      "style_hint": "A stepped cliff with a cascading waterfall and a wooden lookout path beside it."
+    },
+    {
+      "district": "terrain",
+      "title": "The way back through the wardrobe",
+      "paraphrase": "Likens the Realm of Mathematics to Middle-earth and Narnia, from which shaken young mathematicians are now hunting for the way back through the wardrobe toward banks and insurance companies.",
+      "style_hint": "A tall wooden wardrobe standing ajar at the edge of a snowy pine grove."
+    },
+    {
+      "district": "war",
+      "title": "Machines from a neighboring realm",
+      "paraphrase": "Machines forged in the neighboring realm of Computer Science have crossed borders and mountain ranges that human diggers took years to traverse, returning with reports faster than anyone can check them.",
+      "style_hint": "An iron frontier gate beneath jagged peaks with armoured surveyors crossing."
+    }
+  ]
+}

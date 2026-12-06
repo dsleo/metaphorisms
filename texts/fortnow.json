@@ -1,0 +1,22 @@
+{
+  "id": "fortnow",
+  "title": "Why read proofs anymore?",
+  "url": "https://blog.computationalcomplexity.org/2026/11/why-read-proofs-anymore.html",
+  "date": "2026-11-23",
+  "author": "Lance Fortnow and Bill Gasarch",
+  "kind": "essay",
+  "metaphors": [
+    {
+      "district": "food",
+      "title": "Waiting for the movie or the opera",
+      "paraphrase": "Facing a 17-million-line Lean proof of the Riemann Hypothesis feels like skipping the last Harry Potter brick to wait for the movie—or waiting for Unique Games: The Opera—while a beautiful proof from the Book remains a work of art.",
+      "style_hint": "A small cinema marquee beside an opera house pediment."
+    },
+    {
+      "district": "machines",
+      "title": "Slide rules and times tables",
+      "paraphrase": "Asks whether human proof-reading will go the way of the slide rule, or stay foundational the way children still learn their times tables even though calculators exist.",
+      "style_hint": "A long wooden slide rule resting next to a pocket calculator."
+    }
+  ]
+}

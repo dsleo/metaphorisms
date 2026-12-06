@@ -1,0 +1,36 @@
+{
+  "id": "sandhu",
+  "title": "Smart People React to the Fall of the Riemann Hypothesis",
+  "url": "https://hardlyworking1.substack.com/p/inkhaveners-react-the-riemann-hypothesis",
+  "date": "2026-11-21",
+  "author": "Harjas Sandhu",
+  "kind": "essay",
+  "metaphors": [
+    {
+      "district": "war",
+      "title": "Aircraft carrier and hypersonic missile",
+      "paraphrase": "An interviewee compares the fall of the Riemann Hypothesis to a U.S. aircraft carrier being sunk by a hypersonic missile—a solemn, historic milestone only because it is the first time an inevitable strike landed.",
+      "style_hint": "A flat-topped aircraft carrier deck with a streak descending from above."
+    },
+    {
+      "district": "grief",
+      "title": "The teacher blurting out the answer",
+      "paraphrase": "An interviewee likens AI-generated proofs to a teacher announcing the answer without calling on anyone in class, taking away humanity's chance to struggle and work it out.",
+      "style_hint": "A classroom blackboard already filled with the final answer before an empty desk."
+    },
+    {
+      "district": "cosmos",
+      "title": "Deep Thought's answer of 42",
+      "paraphrase": "Compares an AI handing down a verified proof without new conceptual tools to Douglas Adams's supercomputer computing the answer 42 while unable to formulate the ultimate question.",
+      "style_hint": "A monolithic pedestal console displaying the numeral 42."
+    },
+    {
+      "district": "body",
+      "title": "Deer grazing on a pasture of problems",
+      "paraphrase": "A reader pictures open problems as a pasture and mathematicians as deer meant to digest the grass themselves; letting AI clear the field turns humans into domesticated housecats fed by AI masters.",
+      "author": "Readers on Sandhu's post",
+      "kind": "comment",
+      "style_hint": "A fenced green pasture with grazing deer beside a small domestic porch."
+    }
+  ]
+}

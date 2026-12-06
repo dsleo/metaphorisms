@@ -1,0 +1,28 @@
+{
+  "id": "calegari",
+  "title": "Mathematics has changed. Let’s act like it",
+  "url": "https://terrytao.wordpress.com/2026/11/01/mathematics-has-changed-lets-act-like-it/",
+  "date": "2026-11-01",
+  "author": "Frank Calegari",
+  "kind": "essay",
+  "metaphors": [
+    {
+      "district": "machines",
+      "title": "Spirit duplicator and confetti",
+      "paraphrase": "OpenAI's mass release of 700 papers feels like having the classification of finite simple groups dumped in your office, printed on a smudged spirit duplicator and scattered like confetti across the floor.",
+      "style_hint": "A cranked mimeograph drum spraying smudged paper scraps across a study floor."
+    },
+    {
+      "district": "cosmos",
+      "title": "Winding paths past a galactic bypass",
+      "paraphrase": "When mathematicians mourn the winding trails skipped by AI's galactic bypass, those older roads still exist if the profession chooses to walk and reward them.",
+      "style_hint": "A sweeping elevated highway arcing above a quiet winding lane."
+    },
+    {
+      "district": "speed",
+      "title": "Boarding the plane with open eyes",
+      "paraphrase": "Ready to board the new fleet of exploration airplanes to see the mathematical landscape from above, while warning that anyone who walked the ground with eyes closed will recognize nothing from the air.",
+      "style_hint": "A small hangar and airstrip with a monoplane poised for takeoff."
+    }
+  ]
+}
