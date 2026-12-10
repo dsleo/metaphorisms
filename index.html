@@ -320,6 +320,11 @@ body.replaying #fogbtn,body.replaying .notice{display:none}
 
 .sky-q{display:none} body.quanta .sky-q{display:inline}
 
+.intro{margin:auto;max-width:min(360px,calc(100% - 32px));background:var(--panel);color:var(--ink);border:1px solid var(--panel-line);border-radius:12px;padding:22px;text-align:center}
+.intro::backdrop{background:rgba(0,0,0,.5)}
+.intro p{font-size:19px;margin:0 0 10px}
+.intro p.sub{font-size:14px;margin:0 0 16px}
+
 /* phones: drop the costly full-screen effects */
 @media (max-width:720px){ .grain{display:none!important} body.neon #objects,body.neon #air{filter:none} .bld{transition:none} }
 </style>
@@ -346,6 +351,8 @@ body.replaying #fogbtn,body.replaying .notice{display:none}
   </g>
 </svg>
 <aside class="panel" id="panel" aria-live="polite"></aside>
+<dialog class="intro" id="intro" aria-labelledby="introtext"><form method="dialog"><p id="introtext">How do we picture AI coming to mathematics?</p><p class="sub">We collected the metaphors from essays, papers, blog posts, comments and tweets by mathematicians and others.</p><button class="linkbtn" autofocus>Explore the city</button></form></dialog>
+<script>try{ if(!localStorage.getItem("city-intro")){ document.getElementById("intro").showModal(); localStorage.setItem("city-intro","1"); } }catch(e){}</script>
 <header class="titlebar"><h1>Metaphorisms</h1><div class="crumb" id="crumb" hidden></div></header>
 <div class="grain" aria-hidden="true"></div><div class="tip" id="tip"></div><div id="dtags"></div>
 <div class="zoom">
