@@ -1,0 +1,35 @@
+{
+  "id": "kakaesAvalanche",
+  "title": "The AI Avalanche Continues to Sweep Over Math",
+  "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+  "date": "2026-12-11",
+  "author": "Konstantin Kakaes",
+  "kind": "essay",
+  "metaphors": [
+    {
+      "district": "grief",
+      "title": "AI avalanche",
+      "paraphrase": "AI output arrives like an avalanche sweeping over mathematics, burying the field under more results than it can absorb."
+    },
+    {
+      "district": "terrain",
+      "title": "Building the landscape",
+      "paraphrase": "The models keep building new terrain for mathematicians to explore, and extend the maps humanity has drawn over millennia."
+    },
+    {
+      "district": "religion",
+      "title": "Alien oracle",
+      "paraphrase": "AI as an otherworldly oracle, a mysterious source of answers that no one quite understands."
+    },
+    {
+      "district": "war",
+      "title": "Brute force against insight",
+      "paraphrase": "Rapid algorithmic brute force pushes aside the hard-won insight of human mathematicians."
+    },
+    {
+      "district": "build",
+      "title": "Unlocking a door",
+      "paraphrase": "A single new definition unlocks a whole set of results, like a key that opens many locked rooms at once."
+    }
+  ]
+}
